@@ -13,18 +13,17 @@
 * Logged in users can view a list of top-rated (1-10) manga and top mangas of all time.
 * Display a side navigation bar of all the manga categories.
 * Display new releases or updates on manga.
+* Manga description page that includes details about the manga e.g. author, a short description of the book, ratings and number of reviews, and where to buy/read.
 
 ## 4. Manga Bookshelves
-* Logged in users can view their collection of manga (Read, Currently Reading, Want to Read.
+* Logged in users can view their collection of manga (Read, Currently Reading, Want to Read).
 
 ## 5. Manga Reviews
 * Logged in users can leave reviews on mangas.
-* This feature will include an upvote/downvote section and a comment section.
-* All can view any manga review but cannot upvote/downvote or leave a review.
+* All users can view any manga review but cannot upvote/downvote or leave a review.
 
-## 6. Read Status
-* Logged in user can mark books as "will read", "have read", and "in progress".
+## 6. Upvote/downvote Feature for Mangas
+* Logged in users can upvote and downvote specific mangas.
 
 ## 7. Bonus Features
-* Create categories side bar where all the manga genres are listed.
-* Manga description page that includes details about the manga e.g. author, a short description of the book, ratings and number of reviews, and where to buy/read.
+* Search for manga.
