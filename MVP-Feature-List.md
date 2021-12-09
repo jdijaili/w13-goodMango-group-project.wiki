@@ -10,7 +10,7 @@
 ## 2. Hosting on Heroku
 
 ## 3. Displaying Mangas
-* Logged in users can view a list of top-rated (1-10) manga and top mangas of all time.
+* All users can view a list of top-rated (1-10) manga and top mangas of all time.
 * Display a side navigation bar of all the manga categories.
 * Display new releases or updates on manga.
 * Manga description page that includes details about the manga e.g. author, a short description of the book, ratings and number of reviews, and where to buy/read.
