@@ -14,7 +14,7 @@
 | id | integer | not null, primary key |
 | userId | integer | not null |
 | mangaId | integer | not null |
-| vote | boolean | not null |
+| vote | boolean |  |
 * `mangaId` references `mangas` table
 * `userId` references `users` table
 
