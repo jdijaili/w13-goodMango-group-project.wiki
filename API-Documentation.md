@@ -8,12 +8,6 @@ This web app uses the following API routes to dynamically update the page to cre
    * `DELETE /api/bookshelves/:id` 
    * `DELETE /api/bookshelves/:id/mangas/:id` 
 
-## Reviews
- * A logged in user can create reviews for a manga with visible confirmation without causing a refresh/redirect.
-   * `POST /api/mangas/:id/reviews`
-   * `PUT /api/reviews/:id`
-   * `DELETE /api/reviews/:id`
-
 ## Votes
  * A logged in user can vote on a manga with visible confirmation without causing a refresh/redirect.
    * `POST /api/mangas/:id/votes`
