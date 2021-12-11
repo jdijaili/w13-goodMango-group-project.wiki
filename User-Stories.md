@@ -89,18 +89,18 @@ endpoint /bookshelves/:id/delete
 ## Create
   * As a logged in user, I can navigate to a specific manga page and add a review to that manga so that I can express my opinions on the specific manga and let other users read it.
   * On the specific manga page there should be a "Leave a Review Form" button where I can submit my review.
-  * Upon submission, the review should be dynamically rendered on the specific manga page displaying my review. 
+  * Upon submission, I should be redirected to a page displaying a success message and my review. 
 
 ## Update
   * As a logged in user, I can navigate to a specific manga page and update my review for that page so that I can modify my opinions on the specific manga and let other users read it.
   * On the specific manga page there should be an edit button next to my review.
-  * When I click on it, it should dynamically display an edit review form.
-  * Upon submission, the updated review should be displayed dynamically on the specific manga page.
+  * When I click on it, it should redirect me to a page that displays an edit review form.
+  * Upon submission, I should be redirected to a page displaying a success message and my updated review. 
 
 ## Delete
   * As a logged in user, I can navigate to a specific manga page and delete my review(s) for that page so that I can delete my opinions on the specific manga and so other users cannot read it.
   * On the specific manga page there should be an delete button next to my review.
-  * When I click on it, it should dynamically remove my review from the list of reviews on the specific manga page.
+  * When I click on it, I should be redirected to a page displaying a success message.
 
 # Votes
 ## Read
