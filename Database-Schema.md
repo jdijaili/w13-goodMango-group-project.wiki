@@ -25,9 +25,9 @@
 | column name | data type | constraints |
 |-------------|-----------|------------|
 | id | integer | not null, primary key |
-| username | varchar | not null |
-| password | varchar | not null |
-| email | varchar | not null |
+| username | varchar(50) | not null |
+| hashedPassword | STRING.BINARY | not null |
+| email | varchar(255) | not null, unique |
 
 
 ## `reviews`
