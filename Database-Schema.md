@@ -1,4 +1,4 @@
-<iframe width="560" height="315" src='https://dbdiagram.io/embed/61aff2d28c901501c0e59fc9'> </iframe>
+`<iframe width="560" height="315" src='https://dbdiagram.io/embed/61aff2d28c901501c0e59fc9'> </iframe>`
 
 ## `mangas`
 | column name | data type | constraints|
