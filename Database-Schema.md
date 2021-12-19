@@ -10,16 +10,6 @@
 | description | text | not null |
 | year | integer | not null |
 
-## `votes`
-| column name | data type | constraints |
-|-------------|-----------|------------|
-| id | integer | not null, primary key |
-| userId | integer | not null |
-| mangaId | integer | not null |
-| vote | boolean |  |
-* `mangaId` references `mangas` table
-* `userId` references `users` table
-
 
 ## `users`
 | column name | data type | constraints |
@@ -73,5 +63,15 @@
 | genreId | integer | not null |
 * `mangaId` references `mangas` table
 * `genreId` references `genres` table
+
+## `votes`
+| column name | data type | constraints |
+|-------------|-----------|------------|
+| id | integer | not null, primary key |
+| userId | integer | not null |
+| mangaId | integer | not null |
+| vote | boolean |  |
+* `mangaId` references `mangas` table
+* `userId` references `users` table
 
 
